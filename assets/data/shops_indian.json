@@ -1,0 +1,5002 @@
+[
+  {
+    "id": "S001",
+    "name": "Shree Supermarket",
+    "category": "🛒 Shopping",
+    "latitude": 19.616099,
+    "longitude": 74.059151,
+    "rating": 4.0,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9579653859"
+  },
+  {
+    "id": "S002",
+    "name": "Sai Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.644494,
+    "longitude": 74.195864,
+    "rating": 3.7,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9119404280"
+  },
+  {
+    "id": "S003",
+    "name": "Ganga Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.591279,
+    "longitude": 74.207707,
+    "rating": 3.7,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9957162736"
+  },
+  {
+    "id": "S004",
+    "name": "Radhika Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.705058,
+    "longitude": 74.094817,
+    "rating": 4.9,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9746758178"
+  },
+  {
+    "id": "S005",
+    "name": "Annapurna Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.64152,
+    "longitude": 74.20379,
+    "rating": 4.2,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9241697879"
+  },
+  {
+    "id": "S006",
+    "name": "Annapurna Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.594022,
+    "longitude": 74.210508,
+    "rating": 4.9,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9594512528"
+  },
+  {
+    "id": "S007",
+    "name": "Saraswati Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.60285,
+    "longitude": 74.171712,
+    "rating": 4.3,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9965500201"
+  },
+  {
+    "id": "S008",
+    "name": "Sundaram Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.617975,
+    "longitude": 74.189637,
+    "rating": 3.5,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9701121925"
+  },
+  {
+    "id": "S009",
+    "name": "Ganesh Repair Center",
+    "category": "🔧 Services",
+    "latitude": 19.61472,
+    "longitude": 74.058854,
+    "rating": 4.5,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9140478698"
+  },
+  {
+    "id": "S010",
+    "name": "Sundaram Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.637987,
+    "longitude": 74.090474,
+    "rating": 4.7,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9901812909"
+  },
+  {
+    "id": "S011",
+    "name": "Sundaram Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.543103,
+    "longitude": 74.13954,
+    "rating": 4.7,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9649571002"
+  },
+  {
+    "id": "S012",
+    "name": "Ashirwad Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.663345,
+    "longitude": 74.159809,
+    "rating": 4.6,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9785921005"
+  },
+  {
+    "id": "S013",
+    "name": "Sai General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.669596,
+    "longitude": 74.108674,
+    "rating": 4.8,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9465839233"
+  },
+  {
+    "id": "S014",
+    "name": "Kaveri Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.64404,
+    "longitude": 74.211735,
+    "rating": 4.0,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9575949046"
+  },
+  {
+    "id": "S015",
+    "name": "Nandini Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.598351,
+    "longitude": 74.169494,
+    "rating": 3.6,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9350786602"
+  },
+  {
+    "id": "S016",
+    "name": "Mahalaxmi General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.666995,
+    "longitude": 74.174082,
+    "rating": 4.7,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9549754021"
+  },
+  {
+    "id": "S017",
+    "name": "Laxmi Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.599257,
+    "longitude": 74.142891,
+    "rating": 3.5,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9535707632"
+  },
+  {
+    "id": "S018",
+    "name": "Annapurna Supermarket",
+    "category": "🛒 Shopping",
+    "latitude": 19.589605,
+    "longitude": 74.114026,
+    "rating": 4.7,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9296034391"
+  },
+  {
+    "id": "S019",
+    "name": "Ganesh Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.591419,
+    "longitude": 74.072631,
+    "rating": 4.6,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9843325633"
+  },
+  {
+    "id": "S020",
+    "name": "Ashirwad Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.635855,
+    "longitude": 74.211647,
+    "rating": 5.0,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9742733739"
+  },
+  {
+    "id": "S021",
+    "name": "Vishal Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.675085,
+    "longitude": 74.048052,
+    "rating": 4.6,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9847476538"
+  },
+  {
+    "id": "S022",
+    "name": "Raj Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.620978,
+    "longitude": 74.128799,
+    "rating": 4.8,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9349732560"
+  },
+  {
+    "id": "S023",
+    "name": "Vishal Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.58387,
+    "longitude": 74.07589,
+    "rating": 4.1,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9830497451"
+  },
+  {
+    "id": "S024",
+    "name": "Sundaram Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.69992,
+    "longitude": 74.127382,
+    "rating": 4.4,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9423546298"
+  },
+  {
+    "id": "S025",
+    "name": "Manoj Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.686692,
+    "longitude": 74.077697,
+    "rating": 4.9,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9225330611"
+  },
+  {
+    "id": "S026",
+    "name": "Ganga Veg House",
+    "category": "🍕 Restaurant",
+    "latitude": 19.615391,
+    "longitude": 74.089869,
+    "rating": 4.2,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9338065138"
+  },
+  {
+    "id": "S027",
+    "name": "Patel Repair Center",
+    "category": "🔧 Services",
+    "latitude": 19.645258,
+    "longitude": 74.181741,
+    "rating": 3.9,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9331715806"
+  },
+  {
+    "id": "S028",
+    "name": "Vishal Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.638111,
+    "longitude": 74.051654,
+    "rating": 4.4,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9464858624"
+  },
+  {
+    "id": "S029",
+    "name": "Radhika Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.601203,
+    "longitude": 74.145489,
+    "rating": 4.5,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9221297933"
+  },
+  {
+    "id": "S030",
+    "name": "Annapurna General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.629674,
+    "longitude": 74.140015,
+    "rating": 3.7,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9581244204"
+  },
+  {
+    "id": "S031",
+    "name": "Chirag Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.562751,
+    "longitude": 74.130715,
+    "rating": 4.2,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9736078920"
+  },
+  {
+    "id": "S032",
+    "name": "Chirag Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.623903,
+    "longitude": 74.133497,
+    "rating": 3.8,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9860670247"
+  },
+  {
+    "id": "S033",
+    "name": "Balaji Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.635967,
+    "longitude": 74.170124,
+    "rating": 4.8,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9355744111"
+  },
+  {
+    "id": "S034",
+    "name": "Nandini Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.633097,
+    "longitude": 74.177749,
+    "rating": 4.8,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9548425140"
+  },
+  {
+    "id": "S035",
+    "name": "Shree Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.636693,
+    "longitude": 74.122827,
+    "rating": 4.5,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9841174816"
+  },
+  {
+    "id": "S036",
+    "name": "Laxmi Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.625781,
+    "longitude": 74.134378,
+    "rating": 3.6,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9163332040"
+  },
+  {
+    "id": "S037",
+    "name": "Jyoti General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.551347,
+    "longitude": 74.069615,
+    "rating": 4.9,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9866216275"
+  },
+  {
+    "id": "S038",
+    "name": "Sundaram Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.637027,
+    "longitude": 74.181735,
+    "rating": 4.8,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9424759236"
+  },
+  {
+    "id": "S039",
+    "name": "Chirag Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.631759,
+    "longitude": 74.046514,
+    "rating": 3.8,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9366251915"
+  },
+  {
+    "id": "S040",
+    "name": "Shree Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.603367,
+    "longitude": 74.04959,
+    "rating": 3.7,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9635006657"
+  },
+  {
+    "id": "S041",
+    "name": "Patel Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.534922,
+    "longitude": 74.114132,
+    "rating": 4.9,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9626293545"
+  },
+  {
+    "id": "S042",
+    "name": "Nandini Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.6415,
+    "longitude": 74.103982,
+    "rating": 4.2,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9295113189"
+  },
+  {
+    "id": "S043",
+    "name": "Kaveri Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.639023,
+    "longitude": 74.170632,
+    "rating": 4.5,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9759271669"
+  },
+  {
+    "id": "S044",
+    "name": "Ganesh Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.549088,
+    "longitude": 74.06472,
+    "rating": 3.8,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9555929288"
+  },
+  {
+    "id": "S045",
+    "name": "Kaveri Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.615165,
+    "longitude": 74.158892,
+    "rating": 3.7,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9968575304"
+  },
+  {
+    "id": "S046",
+    "name": "Mahalaxmi Stationery",
+    "category": "⚡ Other",
+    "latitude": 19.679583,
+    "longitude": 74.168956,
+    "rating": 3.8,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9353995769"
+  },
+  {
+    "id": "S047",
+    "name": "Sundaram Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.56866,
+    "longitude": 74.177555,
+    "rating": 4.5,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9351634422"
+  },
+  {
+    "id": "S048",
+    "name": "Shree Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.545635,
+    "longitude": 74.102911,
+    "rating": 4.5,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9617779080"
+  },
+  {
+    "id": "S049",
+    "name": "Ganga Stationery",
+    "category": "⚡ Other",
+    "latitude": 19.695455,
+    "longitude": 74.144257,
+    "rating": 3.7,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9190102913"
+  },
+  {
+    "id": "S050",
+    "name": "Jyoti Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.708476,
+    "longitude": 74.116489,
+    "rating": 3.6,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9199935744"
+  },
+  {
+    "id": "S051",
+    "name": "Patel Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.57003,
+    "longitude": 74.092439,
+    "rating": 4.5,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9366502637"
+  },
+  {
+    "id": "S052",
+    "name": "Saraswati Hospital",
+    "category": "🏥 Medical",
+    "latitude": 19.609487,
+    "longitude": 74.06152,
+    "rating": 4.8,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9970337364"
+  },
+  {
+    "id": "S053",
+    "name": "Manoj Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.591691,
+    "longitude": 74.127182,
+    "rating": 3.8,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9909165866"
+  },
+  {
+    "id": "S054",
+    "name": "Mahalaxmi Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.663502,
+    "longitude": 74.151388,
+    "rating": 4.6,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9157950386"
+  },
+  {
+    "id": "S055",
+    "name": "Om Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.620304,
+    "longitude": 74.082153,
+    "rating": 3.7,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9152472492"
+  },
+  {
+    "id": "S056",
+    "name": "Ganesh Veg House",
+    "category": "🍕 Restaurant",
+    "latitude": 19.687106,
+    "longitude": 74.163885,
+    "rating": 4.7,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9394681499"
+  },
+  {
+    "id": "S057",
+    "name": "Manoj General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.598051,
+    "longitude": 74.0702,
+    "rating": 4.5,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9284148532"
+  },
+  {
+    "id": "S058",
+    "name": "Nandini Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.63257,
+    "longitude": 74.096329,
+    "rating": 4.9,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9477941562"
+  },
+  {
+    "id": "S059",
+    "name": "Balaji Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.63982,
+    "longitude": 74.049449,
+    "rating": 3.9,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9695553800"
+  },
+  {
+    "id": "S060",
+    "name": "Radhika Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.569884,
+    "longitude": 74.13064,
+    "rating": 3.5,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9474790632"
+  },
+  {
+    "id": "S061",
+    "name": "Patel Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.695318,
+    "longitude": 74.115488,
+    "rating": 4.5,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9420333057"
+  },
+  {
+    "id": "S062",
+    "name": "Manoj Supermarket",
+    "category": "🛒 Shopping",
+    "latitude": 19.554487,
+    "longitude": 74.065289,
+    "rating": 4.7,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9764762554"
+  },
+  {
+    "id": "S063",
+    "name": "Ganesh Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.650876,
+    "longitude": 74.191036,
+    "rating": 4.4,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9191659029"
+  },
+  {
+    "id": "S064",
+    "name": "Patel Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.675346,
+    "longitude": 74.143411,
+    "rating": 4.6,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9307105424"
+  },
+  {
+    "id": "S065",
+    "name": "Radhika Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.613532,
+    "longitude": 74.206368,
+    "rating": 4.4,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9982697489"
+  },
+  {
+    "id": "S066",
+    "name": "Manoj Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.565002,
+    "longitude": 74.160994,
+    "rating": 3.5,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9101609367"
+  },
+  {
+    "id": "S067",
+    "name": "Balaji Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.670133,
+    "longitude": 74.122415,
+    "rating": 3.7,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9675696416"
+  },
+  {
+    "id": "S068",
+    "name": "Chirag Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.544139,
+    "longitude": 74.085627,
+    "rating": 4.9,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9610583438"
+  },
+  {
+    "id": "S069",
+    "name": "Sai Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.586355,
+    "longitude": 74.156743,
+    "rating": 4.4,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9864471571"
+  },
+  {
+    "id": "S070",
+    "name": "Mahalaxmi Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.668149,
+    "longitude": 74.152319,
+    "rating": 4.6,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9932014314"
+  },
+  {
+    "id": "S071",
+    "name": "Manoj Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.577294,
+    "longitude": 74.071487,
+    "rating": 4.9,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9443001418"
+  },
+  {
+    "id": "S072",
+    "name": "Ashirwad Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.642906,
+    "longitude": 74.064804,
+    "rating": 4.9,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9624263653"
+  },
+  {
+    "id": "S073",
+    "name": "Laxmi Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.675007,
+    "longitude": 74.059954,
+    "rating": 3.6,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9925589555"
+  },
+  {
+    "id": "S074",
+    "name": "Shree Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.606703,
+    "longitude": 74.112016,
+    "rating": 3.9,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9631729861"
+  },
+  {
+    "id": "S075",
+    "name": "Shree Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.611379,
+    "longitude": 74.198191,
+    "rating": 3.8,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9469452532"
+  },
+  {
+    "id": "S076",
+    "name": "Manoj Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.629515,
+    "longitude": 74.189757,
+    "rating": 4.6,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9769854949"
+  },
+  {
+    "id": "S077",
+    "name": "Patel Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.644223,
+    "longitude": 74.122235,
+    "rating": 4.6,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9161780980"
+  },
+  {
+    "id": "S078",
+    "name": "Shree Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.557054,
+    "longitude": 74.174976,
+    "rating": 4.2,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9661008705"
+  },
+  {
+    "id": "S079",
+    "name": "Saraswati Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.704724,
+    "longitude": 74.124677,
+    "rating": 3.6,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9356606571"
+  },
+  {
+    "id": "S080",
+    "name": "Manoj Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.587491,
+    "longitude": 74.07654,
+    "rating": 4.4,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9499703268"
+  },
+  {
+    "id": "S081",
+    "name": "Saraswati Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.685078,
+    "longitude": 74.094599,
+    "rating": 4.1,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9448638757"
+  },
+  {
+    "id": "S082",
+    "name": "Manoj Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.633641,
+    "longitude": 74.168321,
+    "rating": 4.7,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9773166747"
+  },
+  {
+    "id": "S083",
+    "name": "Laxmi Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.541073,
+    "longitude": 74.158268,
+    "rating": 3.8,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9388247658"
+  },
+  {
+    "id": "S084",
+    "name": "Kaveri Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.573869,
+    "longitude": 74.078335,
+    "rating": 3.7,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9164676007"
+  },
+  {
+    "id": "S085",
+    "name": "Radhika Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.661384,
+    "longitude": 74.104952,
+    "rating": 3.6,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9109132938"
+  },
+  {
+    "id": "S086",
+    "name": "Jyoti Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.537967,
+    "longitude": 74.089364,
+    "rating": 3.9,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9383520985"
+  },
+  {
+    "id": "S087",
+    "name": "Annapurna Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.636564,
+    "longitude": 74.081171,
+    "rating": 3.6,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9254485646"
+  },
+  {
+    "id": "S088",
+    "name": "Raj Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.562334,
+    "longitude": 74.152903,
+    "rating": 3.9,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9650581599"
+  },
+  {
+    "id": "S089",
+    "name": "Vishal Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.643424,
+    "longitude": 74.113591,
+    "rating": 3.9,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9460918382"
+  },
+  {
+    "id": "S090",
+    "name": "Laxmi Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.605788,
+    "longitude": 74.193197,
+    "rating": 4.5,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9113780632"
+  },
+  {
+    "id": "S091",
+    "name": "Radhika Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.606525,
+    "longitude": 74.026986,
+    "rating": 4.6,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9722634832"
+  },
+  {
+    "id": "S092",
+    "name": "Mahalaxmi Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.606667,
+    "longitude": 74.12809,
+    "rating": 4.4,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9905768201"
+  },
+  {
+    "id": "S093",
+    "name": "Om Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.609471,
+    "longitude": 74.126694,
+    "rating": 4.0,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9660537514"
+  },
+  {
+    "id": "S094",
+    "name": "Manoj General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.565937,
+    "longitude": 74.177293,
+    "rating": 3.6,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9243521261"
+  },
+  {
+    "id": "S095",
+    "name": "Ganesh Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.607868,
+    "longitude": 74.120294,
+    "rating": 3.6,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9759263870"
+  },
+  {
+    "id": "S096",
+    "name": "Annapurna Supermarket",
+    "category": "🛒 Shopping",
+    "latitude": 19.687065,
+    "longitude": 74.095046,
+    "rating": 3.8,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9381846020"
+  },
+  {
+    "id": "S097",
+    "name": "Sai Repair Center",
+    "category": "🔧 Services",
+    "latitude": 19.637244,
+    "longitude": 74.151047,
+    "rating": 4.0,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9634922065"
+  },
+  {
+    "id": "S098",
+    "name": "Manoj Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.628652,
+    "longitude": 74.105516,
+    "rating": 4.5,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9732590670"
+  },
+  {
+    "id": "S099",
+    "name": "Jyoti Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.600521,
+    "longitude": 74.10476,
+    "rating": 4.9,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9990452980"
+  },
+  {
+    "id": "S100",
+    "name": "Laxmi Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.556632,
+    "longitude": 74.112713,
+    "rating": 4.0,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9904668615"
+  },
+  {
+    "id": "S101",
+    "name": "Om Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.598776,
+    "longitude": 74.209709,
+    "rating": 4.7,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9975543375"
+  },
+  {
+    "id": "S102",
+    "name": "Ashirwad General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.590396,
+    "longitude": 74.112565,
+    "rating": 4.3,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9918646541"
+  },
+  {
+    "id": "S103",
+    "name": "Patel Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.620059,
+    "longitude": 74.135261,
+    "rating": 3.7,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9584992441"
+  },
+  {
+    "id": "S104",
+    "name": "Kaveri Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.655799,
+    "longitude": 74.119482,
+    "rating": 4.0,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9701271603"
+  },
+  {
+    "id": "S105",
+    "name": "Radhika Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.693124,
+    "longitude": 74.10304,
+    "rating": 3.7,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9399776757"
+  },
+  {
+    "id": "S106",
+    "name": "Ashirwad Veg House",
+    "category": "🍕 Restaurant",
+    "latitude": 19.671417,
+    "longitude": 74.141275,
+    "rating": 3.9,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9436328408"
+  },
+  {
+    "id": "S107",
+    "name": "Ashirwad Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.631987,
+    "longitude": 74.065818,
+    "rating": 4.6,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9595006256"
+  },
+  {
+    "id": "S108",
+    "name": "Annapurna Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.542712,
+    "longitude": 74.11113,
+    "rating": 4.1,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9698251994"
+  },
+  {
+    "id": "S109",
+    "name": "Ganesh Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.58625,
+    "longitude": 74.114766,
+    "rating": 3.8,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9752711613"
+  },
+  {
+    "id": "S110",
+    "name": "Shree Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.606888,
+    "longitude": 74.072398,
+    "rating": 4.5,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9550526947"
+  },
+  {
+    "id": "S111",
+    "name": "Nandini Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.541269,
+    "longitude": 74.15331,
+    "rating": 4.1,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9677601289"
+  },
+  {
+    "id": "S112",
+    "name": "Kaveri Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.574884,
+    "longitude": 74.193004,
+    "rating": 4.6,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9880648619"
+  },
+  {
+    "id": "S113",
+    "name": "Chirag Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.628985,
+    "longitude": 74.158512,
+    "rating": 3.6,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9868219746"
+  },
+  {
+    "id": "S114",
+    "name": "Manoj Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.557296,
+    "longitude": 74.077882,
+    "rating": 4.0,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9948904213"
+  },
+  {
+    "id": "S115",
+    "name": "Annapurna Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.650384,
+    "longitude": 74.040144,
+    "rating": 4.5,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9871223469"
+  },
+  {
+    "id": "S116",
+    "name": "Manoj Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.618496,
+    "longitude": 74.202501,
+    "rating": 4.0,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9110052070"
+  },
+  {
+    "id": "S117",
+    "name": "Saraswati Stationery",
+    "category": "⚡ Other",
+    "latitude": 19.564095,
+    "longitude": 74.148637,
+    "rating": 5.0,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9548434006"
+  },
+  {
+    "id": "S118",
+    "name": "Sundaram Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.566533,
+    "longitude": 74.103615,
+    "rating": 4.5,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9101552227"
+  },
+  {
+    "id": "S119",
+    "name": "Vishal Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.582081,
+    "longitude": 74.068455,
+    "rating": 3.8,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9273835087"
+  },
+  {
+    "id": "S120",
+    "name": "Ganga General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.61172,
+    "longitude": 74.099701,
+    "rating": 4.1,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9596218487"
+  },
+  {
+    "id": "S121",
+    "name": "Shree Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.633021,
+    "longitude": 74.136198,
+    "rating": 3.9,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9480546150"
+  },
+  {
+    "id": "S122",
+    "name": "Ashirwad Supermarket",
+    "category": "🛒 Shopping",
+    "latitude": 19.669419,
+    "longitude": 74.182103,
+    "rating": 4.9,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9425324573"
+  },
+  {
+    "id": "S123",
+    "name": "Sundaram Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.66756,
+    "longitude": 74.135982,
+    "rating": 3.7,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9566071245"
+  },
+  {
+    "id": "S124",
+    "name": "Manoj Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.623369,
+    "longitude": 74.132788,
+    "rating": 3.8,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9399498368"
+  },
+  {
+    "id": "S125",
+    "name": "Patel Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.574851,
+    "longitude": 74.179533,
+    "rating": 3.7,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9963234151"
+  },
+  {
+    "id": "S126",
+    "name": "Shree Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.554674,
+    "longitude": 74.155476,
+    "rating": 3.9,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9427432016"
+  },
+  {
+    "id": "S127",
+    "name": "Saraswati Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.648815,
+    "longitude": 74.079651,
+    "rating": 3.8,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9957053684"
+  },
+  {
+    "id": "S128",
+    "name": "Om Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.58476,
+    "longitude": 74.157512,
+    "rating": 4.4,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9970986056"
+  },
+  {
+    "id": "S129",
+    "name": "Patel Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.616405,
+    "longitude": 74.091169,
+    "rating": 4.3,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9289364315"
+  },
+  {
+    "id": "S130",
+    "name": "Vishal Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.582602,
+    "longitude": 74.087869,
+    "rating": 3.8,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9319387103"
+  },
+  {
+    "id": "S131",
+    "name": "Patel Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.602495,
+    "longitude": 74.193033,
+    "rating": 4.2,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9943638096"
+  },
+  {
+    "id": "S132",
+    "name": "Radhika Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.621742,
+    "longitude": 74.045467,
+    "rating": 4.6,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9382519295"
+  },
+  {
+    "id": "S133",
+    "name": "Ganesh Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.672118,
+    "longitude": 74.154338,
+    "rating": 4.8,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9669049117"
+  },
+  {
+    "id": "S134",
+    "name": "Shree General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.586497,
+    "longitude": 74.082253,
+    "rating": 4.5,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9403984357"
+  },
+  {
+    "id": "S135",
+    "name": "Mahalaxmi Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.61163,
+    "longitude": 74.107088,
+    "rating": 4.7,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9986695756"
+  },
+  {
+    "id": "S136",
+    "name": "Jyoti Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.535628,
+    "longitude": 74.134906,
+    "rating": 4.5,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9662718619"
+  },
+  {
+    "id": "S137",
+    "name": "Balaji General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.572368,
+    "longitude": 74.056196,
+    "rating": 4.3,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9127688540"
+  },
+  {
+    "id": "S138",
+    "name": "Sundaram Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.666734,
+    "longitude": 74.072832,
+    "rating": 3.6,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9768054606"
+  },
+  {
+    "id": "S139",
+    "name": "Balaji Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.640545,
+    "longitude": 74.086546,
+    "rating": 4.3,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9812801052"
+  },
+  {
+    "id": "S140",
+    "name": "Ganesh Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.593873,
+    "longitude": 74.177373,
+    "rating": 4.7,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9214904881"
+  },
+  {
+    "id": "S141",
+    "name": "Patel Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.593512,
+    "longitude": 74.125006,
+    "rating": 4.7,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9175088252"
+  },
+  {
+    "id": "S142",
+    "name": "Vishal Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.65812,
+    "longitude": 74.037834,
+    "rating": 4.9,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9223200539"
+  },
+  {
+    "id": "S143",
+    "name": "Ashirwad Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.550077,
+    "longitude": 74.145883,
+    "rating": 3.9,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9300273954"
+  },
+  {
+    "id": "S144",
+    "name": "Om Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.606968,
+    "longitude": 74.197092,
+    "rating": 4.5,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9657241489"
+  },
+  {
+    "id": "S145",
+    "name": "Jyoti Supermarket",
+    "category": "🛒 Shopping",
+    "latitude": 19.619892,
+    "longitude": 74.126824,
+    "rating": 4.7,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9492558537"
+  },
+  {
+    "id": "S146",
+    "name": "Manoj Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.584495,
+    "longitude": 74.128639,
+    "rating": 4.4,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9571479756"
+  },
+  {
+    "id": "S147",
+    "name": "Ashirwad General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.664347,
+    "longitude": 74.194094,
+    "rating": 4.4,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9377604090"
+  },
+  {
+    "id": "S148",
+    "name": "Mahalaxmi Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.629726,
+    "longitude": 74.056426,
+    "rating": 3.6,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9649728188"
+  },
+  {
+    "id": "S149",
+    "name": "Annapurna Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.603584,
+    "longitude": 74.066423,
+    "rating": 3.8,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9873366755"
+  },
+  {
+    "id": "S150",
+    "name": "Sai Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.699134,
+    "longitude": 74.076877,
+    "rating": 4.0,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9159533624"
+  },
+  {
+    "id": "S151",
+    "name": "Mahalaxmi Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.672574,
+    "longitude": 74.121292,
+    "rating": 3.9,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9225978003"
+  },
+  {
+    "id": "S152",
+    "name": "Om Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.623278,
+    "longitude": 74.070654,
+    "rating": 3.7,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9315762917"
+  },
+  {
+    "id": "S153",
+    "name": "Chirag Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.690419,
+    "longitude": 74.063657,
+    "rating": 4.3,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9343489503"
+  },
+  {
+    "id": "S154",
+    "name": "Kaveri Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.641189,
+    "longitude": 74.070516,
+    "rating": 3.6,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9462524308"
+  },
+  {
+    "id": "S155",
+    "name": "Om Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.667901,
+    "longitude": 74.139837,
+    "rating": 4.8,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9353052409"
+  },
+  {
+    "id": "S156",
+    "name": "Om Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.676773,
+    "longitude": 74.093263,
+    "rating": 3.8,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9512903638"
+  },
+  {
+    "id": "S157",
+    "name": "Laxmi Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.575403,
+    "longitude": 74.081674,
+    "rating": 4.3,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9562057383"
+  },
+  {
+    "id": "S158",
+    "name": "Ashirwad Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.699298,
+    "longitude": 74.099702,
+    "rating": 4.9,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9632779985"
+  },
+  {
+    "id": "S159",
+    "name": "Sai General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.682604,
+    "longitude": 74.158846,
+    "rating": 4.2,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9218208054"
+  },
+  {
+    "id": "S160",
+    "name": "Saraswati Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.618621,
+    "longitude": 74.025601,
+    "rating": 3.6,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9250118085"
+  },
+  {
+    "id": "S161",
+    "name": "Patel Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.629455,
+    "longitude": 74.096248,
+    "rating": 3.9,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9963273489"
+  },
+  {
+    "id": "S162",
+    "name": "Laxmi Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.573973,
+    "longitude": 74.086345,
+    "rating": 4.3,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9619683191"
+  },
+  {
+    "id": "S163",
+    "name": "Patel Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.606986,
+    "longitude": 74.154846,
+    "rating": 3.9,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9467601632"
+  },
+  {
+    "id": "S164",
+    "name": "Ganga Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.644381,
+    "longitude": 74.121557,
+    "rating": 5.0,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9729199704"
+  },
+  {
+    "id": "S165",
+    "name": "Nandini Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.603622,
+    "longitude": 74.174716,
+    "rating": 4.3,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9877567659"
+  },
+  {
+    "id": "S166",
+    "name": "Saraswati Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.546012,
+    "longitude": 74.157447,
+    "rating": 4.1,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9669877944"
+  },
+  {
+    "id": "S167",
+    "name": "Om Repair Center",
+    "category": "🔧 Services",
+    "latitude": 19.647602,
+    "longitude": 74.047859,
+    "rating": 4.9,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9106416167"
+  },
+  {
+    "id": "S168",
+    "name": "Ganga Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.661572,
+    "longitude": 74.055772,
+    "rating": 4.1,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9642150459"
+  },
+  {
+    "id": "S169",
+    "name": "Radhika Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.615585,
+    "longitude": 74.178409,
+    "rating": 3.7,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9667093674"
+  },
+  {
+    "id": "S170",
+    "name": "Laxmi Hospital",
+    "category": "🏥 Medical",
+    "latitude": 19.573066,
+    "longitude": 74.166505,
+    "rating": 4.7,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9168833036"
+  },
+  {
+    "id": "S171",
+    "name": "Nandini Veg House",
+    "category": "🍕 Restaurant",
+    "latitude": 19.583,
+    "longitude": 74.182993,
+    "rating": 4.5,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9640468045"
+  },
+  {
+    "id": "S172",
+    "name": "Jyoti Veg House",
+    "category": "🍕 Restaurant",
+    "latitude": 19.537915,
+    "longitude": 74.144383,
+    "rating": 4.8,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9365698899"
+  },
+  {
+    "id": "S173",
+    "name": "Shree General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.587264,
+    "longitude": 74.105572,
+    "rating": 4.5,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9801984435"
+  },
+  {
+    "id": "S174",
+    "name": "Kaveri Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.700051,
+    "longitude": 74.126632,
+    "rating": 3.5,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9362340695"
+  },
+  {
+    "id": "S175",
+    "name": "Balaji Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.706611,
+    "longitude": 74.1151,
+    "rating": 4.9,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9237739643"
+  },
+  {
+    "id": "S176",
+    "name": "Jyoti Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.579419,
+    "longitude": 74.143643,
+    "rating": 4.0,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9763032583"
+  },
+  {
+    "id": "S177",
+    "name": "Chirag Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.625204,
+    "longitude": 74.092149,
+    "rating": 4.5,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9501805460"
+  },
+  {
+    "id": "S178",
+    "name": "Shree Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.702883,
+    "longitude": 74.116626,
+    "rating": 4.7,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9870040125"
+  },
+  {
+    "id": "S179",
+    "name": "Saraswati Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.612508,
+    "longitude": 74.152883,
+    "rating": 4.6,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9876184022"
+  },
+  {
+    "id": "S180",
+    "name": "Sundaram Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.673207,
+    "longitude": 74.074796,
+    "rating": 3.6,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9826153596"
+  },
+  {
+    "id": "S181",
+    "name": "Chirag Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.583462,
+    "longitude": 74.03746,
+    "rating": 4.4,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9679324008"
+  },
+  {
+    "id": "S182",
+    "name": "Patel Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.649548,
+    "longitude": 74.194705,
+    "rating": 3.9,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9617045653"
+  },
+  {
+    "id": "S183",
+    "name": "Ganesh Repair Center",
+    "category": "🔧 Services",
+    "latitude": 19.549524,
+    "longitude": 74.148313,
+    "rating": 3.8,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9973720654"
+  },
+  {
+    "id": "S184",
+    "name": "Patel Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.613175,
+    "longitude": 74.19345,
+    "rating": 4.3,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9943470437"
+  },
+  {
+    "id": "S185",
+    "name": "Ganesh Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.569051,
+    "longitude": 74.184754,
+    "rating": 3.6,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9748229902"
+  },
+  {
+    "id": "S186",
+    "name": "Raj Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.567148,
+    "longitude": 74.091234,
+    "rating": 4.4,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9729045436"
+  },
+  {
+    "id": "S187",
+    "name": "Nandini Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.647579,
+    "longitude": 74.112076,
+    "rating": 3.6,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9326092641"
+  },
+  {
+    "id": "S188",
+    "name": "Patel Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.622418,
+    "longitude": 74.078127,
+    "rating": 5.0,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9716033268"
+  },
+  {
+    "id": "S189",
+    "name": "Ganesh Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.609923,
+    "longitude": 74.10347,
+    "rating": 3.7,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9756418631"
+  },
+  {
+    "id": "S190",
+    "name": "Ganesh Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.631624,
+    "longitude": 74.036794,
+    "rating": 4.4,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9891563386"
+  },
+  {
+    "id": "S191",
+    "name": "Om Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.616772,
+    "longitude": 74.210988,
+    "rating": 3.6,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9552019467"
+  },
+  {
+    "id": "S192",
+    "name": "Raj Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.546218,
+    "longitude": 74.074776,
+    "rating": 3.9,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9603818102"
+  },
+  {
+    "id": "S193",
+    "name": "Ganesh Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.638111,
+    "longitude": 74.040861,
+    "rating": 4.3,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9481876201"
+  },
+  {
+    "id": "S194",
+    "name": "Patel Supermarket",
+    "category": "🛒 Shopping",
+    "latitude": 19.661814,
+    "longitude": 74.182251,
+    "rating": 4.0,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9169433445"
+  },
+  {
+    "id": "S195",
+    "name": "Manoj Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.692407,
+    "longitude": 74.105242,
+    "rating": 3.7,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9313370578"
+  },
+  {
+    "id": "S196",
+    "name": "Shree General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.659944,
+    "longitude": 74.094434,
+    "rating": 4.1,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9215934865"
+  },
+  {
+    "id": "S197",
+    "name": "Radhika Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.600012,
+    "longitude": 74.041647,
+    "rating": 4.9,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9767360132"
+  },
+  {
+    "id": "S198",
+    "name": "Chirag Repair Center",
+    "category": "🔧 Services",
+    "latitude": 19.538201,
+    "longitude": 74.121131,
+    "rating": 4.3,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9502682244"
+  },
+  {
+    "id": "S199",
+    "name": "Saraswati Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.627681,
+    "longitude": 74.055552,
+    "rating": 4.5,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9653431821"
+  },
+  {
+    "id": "S200",
+    "name": "Kaveri Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.629139,
+    "longitude": 74.179724,
+    "rating": 5.0,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9248170768"
+  },
+  {
+    "id": "S201",
+    "name": "Laxmi Hospital",
+    "category": "🏥 Medical",
+    "latitude": 19.65863,
+    "longitude": 74.155907,
+    "rating": 4.7,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9464975760"
+  },
+  {
+    "id": "S202",
+    "name": "Mahalaxmi Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.671427,
+    "longitude": 74.137391,
+    "rating": 4.3,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9967469886"
+  },
+  {
+    "id": "S203",
+    "name": "Balaji Stationery",
+    "category": "⚡ Other",
+    "latitude": 19.666679,
+    "longitude": 74.091425,
+    "rating": 4.2,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9464396820"
+  },
+  {
+    "id": "S204",
+    "name": "Ganesh Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.676043,
+    "longitude": 74.146036,
+    "rating": 4.0,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9289900366"
+  },
+  {
+    "id": "S205",
+    "name": "Ganga Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.639627,
+    "longitude": 74.056474,
+    "rating": 4.3,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9133417950"
+  },
+  {
+    "id": "S206",
+    "name": "Om Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.594641,
+    "longitude": 74.094379,
+    "rating": 3.7,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9134032647"
+  },
+  {
+    "id": "S207",
+    "name": "Laxmi Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.606615,
+    "longitude": 74.210906,
+    "rating": 3.8,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9608618185"
+  },
+  {
+    "id": "S208",
+    "name": "Kaveri Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.628375,
+    "longitude": 74.197548,
+    "rating": 4.7,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9381907228"
+  },
+  {
+    "id": "S209",
+    "name": "Patel Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.614397,
+    "longitude": 74.202776,
+    "rating": 4.0,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9704795888"
+  },
+  {
+    "id": "S210",
+    "name": "Ganesh Hospital",
+    "category": "🏥 Medical",
+    "latitude": 19.693445,
+    "longitude": 74.089227,
+    "rating": 3.6,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9322572896"
+  },
+  {
+    "id": "S211",
+    "name": "Balaji General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.634929,
+    "longitude": 74.199494,
+    "rating": 4.6,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9740795551"
+  },
+  {
+    "id": "S212",
+    "name": "Sai Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.589167,
+    "longitude": 74.076782,
+    "rating": 4.2,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9574084407"
+  },
+  {
+    "id": "S213",
+    "name": "Sai Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.655741,
+    "longitude": 74.109346,
+    "rating": 3.8,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9565245740"
+  },
+  {
+    "id": "S214",
+    "name": "Om Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.69193,
+    "longitude": 74.110335,
+    "rating": 4.7,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9724437057"
+  },
+  {
+    "id": "S215",
+    "name": "Ganga Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.599117,
+    "longitude": 74.178858,
+    "rating": 4.9,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9822924706"
+  },
+  {
+    "id": "S216",
+    "name": "Saraswati Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.572859,
+    "longitude": 74.147727,
+    "rating": 4.1,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9638740866"
+  },
+  {
+    "id": "S217",
+    "name": "Chirag Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.69891,
+    "longitude": 74.145739,
+    "rating": 4.8,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9830443169"
+  },
+  {
+    "id": "S218",
+    "name": "Laxmi Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.609617,
+    "longitude": 74.038901,
+    "rating": 5.0,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9885985022"
+  },
+  {
+    "id": "S219",
+    "name": "Radhika Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.604735,
+    "longitude": 74.048366,
+    "rating": 4.5,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9719984931"
+  },
+  {
+    "id": "S220",
+    "name": "Mahalaxmi Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.593268,
+    "longitude": 74.079041,
+    "rating": 4.1,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9844880293"
+  },
+  {
+    "id": "S221",
+    "name": "Mahalaxmi Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.672169,
+    "longitude": 74.134831,
+    "rating": 3.5,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9507830567"
+  },
+  {
+    "id": "S222",
+    "name": "Nandini Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.575071,
+    "longitude": 74.045686,
+    "rating": 4.8,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9181761047"
+  },
+  {
+    "id": "S223",
+    "name": "Raj Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.650034,
+    "longitude": 74.074504,
+    "rating": 4.1,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9424229789"
+  },
+  {
+    "id": "S224",
+    "name": "Raj Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.652009,
+    "longitude": 74.156452,
+    "rating": 4.2,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9570937216"
+  },
+  {
+    "id": "S225",
+    "name": "Patel Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.601143,
+    "longitude": 74.165937,
+    "rating": 4.2,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9135914864"
+  },
+  {
+    "id": "S226",
+    "name": "Balaji Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.588379,
+    "longitude": 74.042059,
+    "rating": 4.9,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9550588366"
+  },
+  {
+    "id": "S227",
+    "name": "Shree Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.684874,
+    "longitude": 74.134101,
+    "rating": 3.7,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9949573913"
+  },
+  {
+    "id": "S228",
+    "name": "Radhika Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.571872,
+    "longitude": 74.102484,
+    "rating": 4.9,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9762861519"
+  },
+  {
+    "id": "S229",
+    "name": "Annapurna Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.653111,
+    "longitude": 74.173687,
+    "rating": 3.6,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9899718411"
+  },
+  {
+    "id": "S230",
+    "name": "Sundaram Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.645441,
+    "longitude": 74.122891,
+    "rating": 3.8,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9534261764"
+  },
+  {
+    "id": "S231",
+    "name": "Shree Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.608237,
+    "longitude": 74.062874,
+    "rating": 4.9,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9653603392"
+  },
+  {
+    "id": "S232",
+    "name": "Raj Veg House",
+    "category": "🍕 Restaurant",
+    "latitude": 19.659811,
+    "longitude": 74.107767,
+    "rating": 4.5,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9368055076"
+  },
+  {
+    "id": "S233",
+    "name": "Ashirwad Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.558961,
+    "longitude": 74.128036,
+    "rating": 4.2,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9181606196"
+  },
+  {
+    "id": "S234",
+    "name": "Chirag Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.610834,
+    "longitude": 74.075882,
+    "rating": 3.7,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9211591652"
+  },
+  {
+    "id": "S235",
+    "name": "Sai Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.598457,
+    "longitude": 74.197958,
+    "rating": 4.5,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9379635634"
+  },
+  {
+    "id": "S236",
+    "name": "Saraswati Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.676253,
+    "longitude": 74.095592,
+    "rating": 4.3,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9781970341"
+  },
+  {
+    "id": "S237",
+    "name": "Sundaram Repair Center",
+    "category": "🔧 Services",
+    "latitude": 19.683583,
+    "longitude": 74.062712,
+    "rating": 4.9,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9979970081"
+  },
+  {
+    "id": "S238",
+    "name": "Balaji Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.669992,
+    "longitude": 74.198111,
+    "rating": 4.2,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9865642855"
+  },
+  {
+    "id": "S239",
+    "name": "Om Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.55215,
+    "longitude": 74.112696,
+    "rating": 4.4,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9701592061"
+  },
+  {
+    "id": "S240",
+    "name": "Ganga General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.624348,
+    "longitude": 74.079874,
+    "rating": 3.7,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9786326926"
+  },
+  {
+    "id": "S241",
+    "name": "Sundaram Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.644234,
+    "longitude": 74.14689,
+    "rating": 4.6,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9836843533"
+  },
+  {
+    "id": "S242",
+    "name": "Radhika Stationery",
+    "category": "⚡ Other",
+    "latitude": 19.558965,
+    "longitude": 74.085883,
+    "rating": 4.2,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9605181258"
+  },
+  {
+    "id": "S243",
+    "name": "Nandini General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.582265,
+    "longitude": 74.079734,
+    "rating": 4.5,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9233872207"
+  },
+  {
+    "id": "S244",
+    "name": "Saraswati Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.643718,
+    "longitude": 74.129575,
+    "rating": 3.9,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9529812989"
+  },
+  {
+    "id": "S245",
+    "name": "Chirag Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.572787,
+    "longitude": 74.192488,
+    "rating": 4.9,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9475490223"
+  },
+  {
+    "id": "S246",
+    "name": "Om Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.596183,
+    "longitude": 74.161584,
+    "rating": 3.5,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9693166571"
+  },
+  {
+    "id": "S247",
+    "name": "Balaji Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.626993,
+    "longitude": 74.152808,
+    "rating": 3.9,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9418520046"
+  },
+  {
+    "id": "S248",
+    "name": "Balaji Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.540409,
+    "longitude": 74.127082,
+    "rating": 3.6,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9514983353"
+  },
+  {
+    "id": "S249",
+    "name": "Sai Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.638629,
+    "longitude": 74.141344,
+    "rating": 4.9,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9210030005"
+  },
+  {
+    "id": "S250",
+    "name": "Balaji Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.695116,
+    "longitude": 74.076891,
+    "rating": 4.1,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9118701127"
+  },
+  {
+    "id": "S251",
+    "name": "Radhika Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.651464,
+    "longitude": 74.054879,
+    "rating": 4.0,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9380059640"
+  },
+  {
+    "id": "S252",
+    "name": "Ganga Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.692636,
+    "longitude": 74.113353,
+    "rating": 3.8,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9869721403"
+  },
+  {
+    "id": "S253",
+    "name": "Vishal Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.661884,
+    "longitude": 74.142596,
+    "rating": 4.8,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9842718353"
+  },
+  {
+    "id": "S254",
+    "name": "Raj Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.622104,
+    "longitude": 74.050771,
+    "rating": 4.4,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9483168610"
+  },
+  {
+    "id": "S255",
+    "name": "Sundaram Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.680868,
+    "longitude": 74.179914,
+    "rating": 4.3,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9379718925"
+  },
+  {
+    "id": "S256",
+    "name": "Jyoti Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.612716,
+    "longitude": 74.079648,
+    "rating": 4.5,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9368144857"
+  },
+  {
+    "id": "S257",
+    "name": "Mahalaxmi Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.572585,
+    "longitude": 74.187338,
+    "rating": 4.3,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9566389382"
+  },
+  {
+    "id": "S258",
+    "name": "Ganesh Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.560545,
+    "longitude": 74.163721,
+    "rating": 4.7,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9688386127"
+  },
+  {
+    "id": "S259",
+    "name": "Patel Repair Center",
+    "category": "🔧 Services",
+    "latitude": 19.644875,
+    "longitude": 74.129159,
+    "rating": 4.5,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9203206074"
+  },
+  {
+    "id": "S260",
+    "name": "Vishal Stationery",
+    "category": "⚡ Other",
+    "latitude": 19.556983,
+    "longitude": 74.106783,
+    "rating": 4.3,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9921298066"
+  },
+  {
+    "id": "S261",
+    "name": "Mahalaxmi Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.550128,
+    "longitude": 74.122968,
+    "rating": 4.1,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9328512735"
+  },
+  {
+    "id": "S262",
+    "name": "Annapurna Stationery",
+    "category": "⚡ Other",
+    "latitude": 19.608055,
+    "longitude": 74.081351,
+    "rating": 4.7,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9756714474"
+  },
+  {
+    "id": "S263",
+    "name": "Kaveri Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.641273,
+    "longitude": 74.059007,
+    "rating": 3.8,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9236843592"
+  },
+  {
+    "id": "S264",
+    "name": "Laxmi General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.556117,
+    "longitude": 74.175975,
+    "rating": 3.7,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9755907054"
+  },
+  {
+    "id": "S265",
+    "name": "Sundaram Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.632329,
+    "longitude": 74.14731,
+    "rating": 4.9,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9461752909"
+  },
+  {
+    "id": "S266",
+    "name": "Balaji Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.627079,
+    "longitude": 74.125123,
+    "rating": 4.3,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9934204220"
+  },
+  {
+    "id": "S267",
+    "name": "Mahalaxmi Hospital",
+    "category": "🏥 Medical",
+    "latitude": 19.641682,
+    "longitude": 74.187099,
+    "rating": 3.7,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9198081537"
+  },
+  {
+    "id": "S268",
+    "name": "Laxmi Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.694355,
+    "longitude": 74.06826,
+    "rating": 3.9,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9848089974"
+  },
+  {
+    "id": "S269",
+    "name": "Chirag Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.647908,
+    "longitude": 74.104467,
+    "rating": 3.9,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9529517055"
+  },
+  {
+    "id": "S270",
+    "name": "Saraswati Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.627481,
+    "longitude": 74.176452,
+    "rating": 3.9,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9167854685"
+  },
+  {
+    "id": "S271",
+    "name": "Mahalaxmi Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.653118,
+    "longitude": 74.151937,
+    "rating": 4.7,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9302646636"
+  },
+  {
+    "id": "S272",
+    "name": "Om General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.536648,
+    "longitude": 74.12027,
+    "rating": 4.8,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9737632469"
+  },
+  {
+    "id": "S273",
+    "name": "Ganga Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.645666,
+    "longitude": 74.097434,
+    "rating": 5.0,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9882369632"
+  },
+  {
+    "id": "S274",
+    "name": "Manoj Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.603921,
+    "longitude": 74.184454,
+    "rating": 3.5,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9553614633"
+  },
+  {
+    "id": "S275",
+    "name": "Ganga Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.657546,
+    "longitude": 74.095946,
+    "rating": 3.7,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9437555790"
+  },
+  {
+    "id": "S276",
+    "name": "Manoj Repair Center",
+    "category": "🔧 Services",
+    "latitude": 19.590368,
+    "longitude": 74.198811,
+    "rating": 3.8,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9368862696"
+  },
+  {
+    "id": "S277",
+    "name": "Laxmi Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.595952,
+    "longitude": 74.189057,
+    "rating": 4.7,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9746360051"
+  },
+  {
+    "id": "S278",
+    "name": "Vishal Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.652795,
+    "longitude": 74.134929,
+    "rating": 4.8,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9776746109"
+  },
+  {
+    "id": "S279",
+    "name": "Saraswati Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.545696,
+    "longitude": 74.165779,
+    "rating": 4.5,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9295755913"
+  },
+  {
+    "id": "S280",
+    "name": "Vishal Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.553299,
+    "longitude": 74.137454,
+    "rating": 3.8,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9783363642"
+  },
+  {
+    "id": "S281",
+    "name": "Nandini Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.665247,
+    "longitude": 74.192705,
+    "rating": 4.5,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9705657004"
+  },
+  {
+    "id": "S282",
+    "name": "Sai Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.593516,
+    "longitude": 74.031421,
+    "rating": 4.2,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9261547197"
+  },
+  {
+    "id": "S283",
+    "name": "Nandini Supermarket",
+    "category": "🛒 Shopping",
+    "latitude": 19.653074,
+    "longitude": 74.115018,
+    "rating": 4.1,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9159209008"
+  },
+  {
+    "id": "S284",
+    "name": "Sai Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.680192,
+    "longitude": 74.141547,
+    "rating": 3.9,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9184566786"
+  },
+  {
+    "id": "S285",
+    "name": "Laxmi Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.650229,
+    "longitude": 74.0566,
+    "rating": 4.3,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9427466956"
+  },
+  {
+    "id": "S286",
+    "name": "Jyoti Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.648754,
+    "longitude": 74.035089,
+    "rating": 3.6,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9893655959"
+  },
+  {
+    "id": "S287",
+    "name": "Raj General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.597122,
+    "longitude": 74.132419,
+    "rating": 4.9,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9736636230"
+  },
+  {
+    "id": "S288",
+    "name": "Om Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.568176,
+    "longitude": 74.059613,
+    "rating": 4.4,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9770795263"
+  },
+  {
+    "id": "S289",
+    "name": "Laxmi Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.674531,
+    "longitude": 74.094592,
+    "rating": 3.9,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9585087253"
+  },
+  {
+    "id": "S290",
+    "name": "Manoj Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.543792,
+    "longitude": 74.13486,
+    "rating": 4.0,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9986989527"
+  },
+  {
+    "id": "S291",
+    "name": "Om Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.653211,
+    "longitude": 74.132687,
+    "rating": 4.6,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9895983160"
+  },
+  {
+    "id": "S292",
+    "name": "Sai Stationery",
+    "category": "⚡ Other",
+    "latitude": 19.637717,
+    "longitude": 74.122865,
+    "rating": 4.3,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9700531784"
+  },
+  {
+    "id": "S293",
+    "name": "Saraswati Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.602384,
+    "longitude": 74.028563,
+    "rating": 4.7,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9807106204"
+  },
+  {
+    "id": "S294",
+    "name": "Radhika Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.675351,
+    "longitude": 74.191866,
+    "rating": 4.9,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9398398226"
+  },
+  {
+    "id": "S295",
+    "name": "Saraswati Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.565426,
+    "longitude": 74.057578,
+    "rating": 4.2,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9914766585"
+  },
+  {
+    "id": "S296",
+    "name": "Raj Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.583614,
+    "longitude": 74.094372,
+    "rating": 3.5,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9761846025"
+  },
+  {
+    "id": "S297",
+    "name": "Shree Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.578292,
+    "longitude": 74.120713,
+    "rating": 3.6,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9720527351"
+  },
+  {
+    "id": "S298",
+    "name": "Ashirwad Hospital",
+    "category": "🏥 Medical",
+    "latitude": 19.59672,
+    "longitude": 74.156103,
+    "rating": 4.8,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9486744233"
+  },
+  {
+    "id": "S299",
+    "name": "Sundaram Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.612358,
+    "longitude": 74.075669,
+    "rating": 3.9,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9803150939"
+  },
+  {
+    "id": "S300",
+    "name": "Nandini Repair Center",
+    "category": "🔧 Services",
+    "latitude": 19.559118,
+    "longitude": 74.168208,
+    "rating": 4.5,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9107944544"
+  },
+  {
+    "id": "S301",
+    "name": "Vishal Veg House",
+    "category": "🍕 Restaurant",
+    "latitude": 19.580381,
+    "longitude": 74.168094,
+    "rating": 4.1,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9774238646"
+  },
+  {
+    "id": "S302",
+    "name": "Sundaram Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.591581,
+    "longitude": 74.116886,
+    "rating": 4.2,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9236432574"
+  },
+  {
+    "id": "S303",
+    "name": "Patel Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.548728,
+    "longitude": 74.102486,
+    "rating": 4.7,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9569101178"
+  },
+  {
+    "id": "S304",
+    "name": "Patel Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.654622,
+    "longitude": 74.144782,
+    "rating": 3.9,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9519396139"
+  },
+  {
+    "id": "S305",
+    "name": "Shree Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.672026,
+    "longitude": 74.138361,
+    "rating": 4.7,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9917862990"
+  },
+  {
+    "id": "S306",
+    "name": "Radhika Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.569289,
+    "longitude": 74.065997,
+    "rating": 4.5,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9286204412"
+  },
+  {
+    "id": "S307",
+    "name": "Shree Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.600987,
+    "longitude": 74.05172,
+    "rating": 4.7,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9474517856"
+  },
+  {
+    "id": "S308",
+    "name": "Ganesh Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.561973,
+    "longitude": 74.135025,
+    "rating": 4.0,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9457034927"
+  },
+  {
+    "id": "S309",
+    "name": "Saraswati Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.659807,
+    "longitude": 74.098554,
+    "rating": 4.6,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9192809629"
+  },
+  {
+    "id": "S310",
+    "name": "Saraswati Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.556291,
+    "longitude": 74.172623,
+    "rating": 3.8,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9256121164"
+  },
+  {
+    "id": "S311",
+    "name": "Mahalaxmi Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.597224,
+    "longitude": 74.128623,
+    "rating": 4.9,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9952378652"
+  },
+  {
+    "id": "S312",
+    "name": "Jyoti Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.624393,
+    "longitude": 74.12897,
+    "rating": 3.7,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9876632670"
+  },
+  {
+    "id": "S313",
+    "name": "Raj Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.669966,
+    "longitude": 74.079327,
+    "rating": 4.4,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9295421463"
+  },
+  {
+    "id": "S314",
+    "name": "Manoj Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.579874,
+    "longitude": 74.107829,
+    "rating": 4.8,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9748218258"
+  },
+  {
+    "id": "S315",
+    "name": "Sai Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.622763,
+    "longitude": 74.097948,
+    "rating": 3.7,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9693978378"
+  },
+  {
+    "id": "S316",
+    "name": "Saraswati Supermarket",
+    "category": "🛒 Shopping",
+    "latitude": 19.676451,
+    "longitude": 74.052308,
+    "rating": 4.3,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9524046498"
+  },
+  {
+    "id": "S317",
+    "name": "Ganga Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.673282,
+    "longitude": 74.084414,
+    "rating": 4.8,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9964361069"
+  },
+  {
+    "id": "S318",
+    "name": "Balaji Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.562653,
+    "longitude": 74.134666,
+    "rating": 3.7,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9709447476"
+  },
+  {
+    "id": "S319",
+    "name": "Ganga Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.560794,
+    "longitude": 74.115072,
+    "rating": 4.6,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9301919458"
+  },
+  {
+    "id": "S320",
+    "name": "Annapurna Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.542736,
+    "longitude": 74.105761,
+    "rating": 4.7,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9656315732"
+  },
+  {
+    "id": "S321",
+    "name": "Saraswati Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.623523,
+    "longitude": 74.058977,
+    "rating": 4.1,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9656569689"
+  },
+  {
+    "id": "S322",
+    "name": "Om Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.617726,
+    "longitude": 74.117467,
+    "rating": 3.6,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9879494460"
+  },
+  {
+    "id": "S323",
+    "name": "Patel Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.659585,
+    "longitude": 74.128437,
+    "rating": 4.6,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9741435069"
+  },
+  {
+    "id": "S324",
+    "name": "Om Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.610526,
+    "longitude": 74.149388,
+    "rating": 4.2,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9273649782"
+  },
+  {
+    "id": "S325",
+    "name": "Ganga Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.608503,
+    "longitude": 74.028201,
+    "rating": 4.1,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9999799553"
+  },
+  {
+    "id": "S326",
+    "name": "Saraswati Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.566507,
+    "longitude": 74.128288,
+    "rating": 4.2,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9554158446"
+  },
+  {
+    "id": "S327",
+    "name": "Saraswati General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.671093,
+    "longitude": 74.172815,
+    "rating": 3.8,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9662279189"
+  },
+  {
+    "id": "S328",
+    "name": "Saraswati Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.626359,
+    "longitude": 74.033145,
+    "rating": 4.4,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9985410890"
+  },
+  {
+    "id": "S329",
+    "name": "Nandini Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.657079,
+    "longitude": 74.172352,
+    "rating": 4.1,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9863689863"
+  },
+  {
+    "id": "S330",
+    "name": "Manoj Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.558136,
+    "longitude": 74.12063,
+    "rating": 3.9,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9410822827"
+  },
+  {
+    "id": "S331",
+    "name": "Kaveri Stationery",
+    "category": "⚡ Other",
+    "latitude": 19.550113,
+    "longitude": 74.160094,
+    "rating": 4.6,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9471577595"
+  },
+  {
+    "id": "S332",
+    "name": "Om Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.617234,
+    "longitude": 74.050522,
+    "rating": 5.0,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9138384902"
+  },
+  {
+    "id": "S333",
+    "name": "Mahalaxmi Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.694706,
+    "longitude": 74.161638,
+    "rating": 4.8,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9861531031"
+  },
+  {
+    "id": "S334",
+    "name": "Ganga Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.546426,
+    "longitude": 74.165209,
+    "rating": 4.7,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9301441810"
+  },
+  {
+    "id": "S335",
+    "name": "Kaveri Supermarket",
+    "category": "🛒 Shopping",
+    "latitude": 19.686169,
+    "longitude": 74.063296,
+    "rating": 3.5,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9823024447"
+  },
+  {
+    "id": "S336",
+    "name": "Sundaram Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.652787,
+    "longitude": 74.127487,
+    "rating": 3.6,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9177306834"
+  },
+  {
+    "id": "S337",
+    "name": "Radhika Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.607195,
+    "longitude": 74.086772,
+    "rating": 4.9,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9601030126"
+  },
+  {
+    "id": "S338",
+    "name": "Jyoti Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.650416,
+    "longitude": 74.208006,
+    "rating": 4.7,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9342340539"
+  },
+  {
+    "id": "S339",
+    "name": "Vishal Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.599559,
+    "longitude": 74.184418,
+    "rating": 4.4,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9858578677"
+  },
+  {
+    "id": "S340",
+    "name": "Raj Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.63379,
+    "longitude": 74.051333,
+    "rating": 4.4,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9117463745"
+  },
+  {
+    "id": "S341",
+    "name": "Ganga Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.606516,
+    "longitude": 74.043727,
+    "rating": 4.5,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9620237581"
+  },
+  {
+    "id": "S342",
+    "name": "Radhika Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.633246,
+    "longitude": 74.16958,
+    "rating": 4.2,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9113426851"
+  },
+  {
+    "id": "S343",
+    "name": "Manoj Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.56274,
+    "longitude": 74.12461,
+    "rating": 3.8,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9498730964"
+  },
+  {
+    "id": "S344",
+    "name": "Ashirwad Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.674616,
+    "longitude": 74.190157,
+    "rating": 5.0,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9350701282"
+  },
+  {
+    "id": "S345",
+    "name": "Kaveri Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.569779,
+    "longitude": 74.06719,
+    "rating": 4.9,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9306937603"
+  },
+  {
+    "id": "S346",
+    "name": "Ganesh Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.682305,
+    "longitude": 74.09454,
+    "rating": 4.9,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9525931153"
+  },
+  {
+    "id": "S347",
+    "name": "Sai Stationery",
+    "category": "⚡ Other",
+    "latitude": 19.572074,
+    "longitude": 74.176032,
+    "rating": 3.8,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9345071497"
+  },
+  {
+    "id": "S348",
+    "name": "Mahalaxmi Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.577278,
+    "longitude": 74.126863,
+    "rating": 4.5,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9271900162"
+  },
+  {
+    "id": "S349",
+    "name": "Ashirwad Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.672804,
+    "longitude": 74.111227,
+    "rating": 4.4,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9958838791"
+  },
+  {
+    "id": "S350",
+    "name": "Mahalaxmi Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.653047,
+    "longitude": 74.051727,
+    "rating": 4.8,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9138054100"
+  },
+  {
+    "id": "S351",
+    "name": "Mahalaxmi Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.639362,
+    "longitude": 74.206267,
+    "rating": 5.0,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9410001816"
+  },
+  {
+    "id": "S352",
+    "name": "Radhika Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.577454,
+    "longitude": 74.185215,
+    "rating": 5.0,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9179067031"
+  },
+  {
+    "id": "S353",
+    "name": "Balaji General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.593571,
+    "longitude": 74.119374,
+    "rating": 4.8,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9660245397"
+  },
+  {
+    "id": "S354",
+    "name": "Ganga Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.537602,
+    "longitude": 74.130049,
+    "rating": 4.1,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9651741159"
+  },
+  {
+    "id": "S355",
+    "name": "Om Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.642824,
+    "longitude": 74.05435,
+    "rating": 4.6,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9264329170"
+  },
+  {
+    "id": "S356",
+    "name": "Ganesh Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.675902,
+    "longitude": 74.050058,
+    "rating": 3.7,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9309213596"
+  },
+  {
+    "id": "S357",
+    "name": "Radhika Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.568412,
+    "longitude": 74.060231,
+    "rating": 4.5,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9860416781"
+  },
+  {
+    "id": "S358",
+    "name": "Saraswati Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.544319,
+    "longitude": 74.077263,
+    "rating": 4.8,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9624517469"
+  },
+  {
+    "id": "S359",
+    "name": "Manoj Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.588163,
+    "longitude": 74.163702,
+    "rating": 4.0,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9548323871"
+  },
+  {
+    "id": "S360",
+    "name": "Annapurna Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.543395,
+    "longitude": 74.114755,
+    "rating": 3.7,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9719029117"
+  },
+  {
+    "id": "S361",
+    "name": "Saraswati Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.703705,
+    "longitude": 74.089001,
+    "rating": 4.7,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9609639863"
+  },
+  {
+    "id": "S362",
+    "name": "Balaji Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.601325,
+    "longitude": 74.197145,
+    "rating": 4.4,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9224637885"
+  },
+  {
+    "id": "S363",
+    "name": "Chirag Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.697487,
+    "longitude": 74.111282,
+    "rating": 3.9,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9180489123"
+  },
+  {
+    "id": "S364",
+    "name": "Jyoti Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.586617,
+    "longitude": 74.146924,
+    "rating": 3.9,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9154473555"
+  },
+  {
+    "id": "S365",
+    "name": "Ganga Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.56758,
+    "longitude": 74.183171,
+    "rating": 4.5,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9791795499"
+  },
+  {
+    "id": "S366",
+    "name": "Chirag Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.66693,
+    "longitude": 74.100086,
+    "rating": 3.9,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9955563799"
+  },
+  {
+    "id": "S367",
+    "name": "Manoj Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.696612,
+    "longitude": 74.169191,
+    "rating": 3.5,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9189770962"
+  },
+  {
+    "id": "S368",
+    "name": "Balaji Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.603768,
+    "longitude": 74.026197,
+    "rating": 3.9,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9664083715"
+  },
+  {
+    "id": "S369",
+    "name": "Balaji Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.623021,
+    "longitude": 74.10005,
+    "rating": 3.7,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9649099076"
+  },
+  {
+    "id": "S370",
+    "name": "Chirag Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.693675,
+    "longitude": 74.121664,
+    "rating": 4.8,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9293572258"
+  },
+  {
+    "id": "S371",
+    "name": "Nandini Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.629002,
+    "longitude": 74.059006,
+    "rating": 4.9,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9374831588"
+  },
+  {
+    "id": "S372",
+    "name": "Vishal Hospital",
+    "category": "🏥 Medical",
+    "latitude": 19.644228,
+    "longitude": 74.209896,
+    "rating": 3.6,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9194658105"
+  },
+  {
+    "id": "S373",
+    "name": "Kaveri Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.635683,
+    "longitude": 74.162116,
+    "rating": 4.2,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9661728768"
+  },
+  {
+    "id": "S374",
+    "name": "Balaji Stationery",
+    "category": "⚡ Other",
+    "latitude": 19.59338,
+    "longitude": 74.18338,
+    "rating": 4.0,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9198620079"
+  },
+  {
+    "id": "S375",
+    "name": "Mahalaxmi Veg House",
+    "category": "🍕 Restaurant",
+    "latitude": 19.695665,
+    "longitude": 74.164932,
+    "rating": 4.5,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9421795190"
+  },
+  {
+    "id": "S376",
+    "name": "Kaveri Hospital",
+    "category": "🏥 Medical",
+    "latitude": 19.535338,
+    "longitude": 74.121067,
+    "rating": 4.1,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9754676951"
+  },
+  {
+    "id": "S377",
+    "name": "Vishal Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.642269,
+    "longitude": 74.030664,
+    "rating": 4.6,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9742460656"
+  },
+  {
+    "id": "S378",
+    "name": "Annapurna Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.654592,
+    "longitude": 74.165486,
+    "rating": 4.8,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9874908586"
+  },
+  {
+    "id": "S379",
+    "name": "Mahalaxmi Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.544876,
+    "longitude": 74.140065,
+    "rating": 4.0,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9136892170"
+  },
+  {
+    "id": "S380",
+    "name": "Mahalaxmi Stationery",
+    "category": "⚡ Other",
+    "latitude": 19.679363,
+    "longitude": 74.074165,
+    "rating": 4.6,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9732927035"
+  },
+  {
+    "id": "S381",
+    "name": "Patel Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.683308,
+    "longitude": 74.124876,
+    "rating": 3.8,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9859031817"
+  },
+  {
+    "id": "S382",
+    "name": "Chirag Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.551112,
+    "longitude": 74.104973,
+    "rating": 3.8,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9957047516"
+  },
+  {
+    "id": "S383",
+    "name": "Ashirwad Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.691596,
+    "longitude": 74.085964,
+    "rating": 3.7,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9339719898"
+  },
+  {
+    "id": "S384",
+    "name": "Raj Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.580056,
+    "longitude": 74.118986,
+    "rating": 4.1,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9624536345"
+  },
+  {
+    "id": "S385",
+    "name": "Laxmi General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.587372,
+    "longitude": 74.122664,
+    "rating": 3.6,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9704501419"
+  },
+  {
+    "id": "S386",
+    "name": "Om Veg House",
+    "category": "🍕 Restaurant",
+    "latitude": 19.597214,
+    "longitude": 74.125718,
+    "rating": 5.0,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9739504319"
+  },
+  {
+    "id": "S387",
+    "name": "Jyoti Hospital",
+    "category": "🏥 Medical",
+    "latitude": 19.624052,
+    "longitude": 74.094295,
+    "rating": 4.9,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9380038471"
+  },
+  {
+    "id": "S388",
+    "name": "Chirag Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.563706,
+    "longitude": 74.08968,
+    "rating": 4.1,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9758409282"
+  },
+  {
+    "id": "S389",
+    "name": "Kaveri Hospital",
+    "category": "🏥 Medical",
+    "latitude": 19.608151,
+    "longitude": 74.122519,
+    "rating": 5.0,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9367902091"
+  },
+  {
+    "id": "S390",
+    "name": "Manoj General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.674408,
+    "longitude": 74.072858,
+    "rating": 3.8,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9882122695"
+  },
+  {
+    "id": "S391",
+    "name": "Ganga Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.6736,
+    "longitude": 74.177939,
+    "rating": 4.9,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9677581055"
+  },
+  {
+    "id": "S392",
+    "name": "Radhika Veg House",
+    "category": "🍕 Restaurant",
+    "latitude": 19.673766,
+    "longitude": 74.111788,
+    "rating": 4.4,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9775129958"
+  },
+  {
+    "id": "S393",
+    "name": "Vishal General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.611563,
+    "longitude": 74.13287,
+    "rating": 4.8,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9551497057"
+  },
+  {
+    "id": "S394",
+    "name": "Kaveri Hospital",
+    "category": "🏥 Medical",
+    "latitude": 19.66696,
+    "longitude": 74.101167,
+    "rating": 3.7,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9762359614"
+  },
+  {
+    "id": "S395",
+    "name": "Om Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.628639,
+    "longitude": 74.128027,
+    "rating": 3.6,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9532820494"
+  },
+  {
+    "id": "S396",
+    "name": "Patel Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.636576,
+    "longitude": 74.096572,
+    "rating": 4.5,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9575717933"
+  },
+  {
+    "id": "S397",
+    "name": "Kaveri Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.574524,
+    "longitude": 74.136083,
+    "rating": 4.3,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9180056184"
+  },
+  {
+    "id": "S398",
+    "name": "Laxmi Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.55942,
+    "longitude": 74.106734,
+    "rating": 3.8,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9590830444"
+  },
+  {
+    "id": "S399",
+    "name": "Mahalaxmi Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.592421,
+    "longitude": 74.033815,
+    "rating": 4.4,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9260222788"
+  },
+  {
+    "id": "S400",
+    "name": "Laxmi Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.573044,
+    "longitude": 74.113904,
+    "rating": 4.1,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9894914737"
+  },
+  {
+    "id": "S401",
+    "name": "Om Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.539837,
+    "longitude": 74.139095,
+    "rating": 4.7,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9877501889"
+  },
+  {
+    "id": "S402",
+    "name": "Sai Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.678718,
+    "longitude": 74.171748,
+    "rating": 4.9,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9378770477"
+  },
+  {
+    "id": "S403",
+    "name": "Annapurna Repair Center",
+    "category": "🔧 Services",
+    "latitude": 19.597096,
+    "longitude": 74.057353,
+    "rating": 3.6,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9170307077"
+  },
+  {
+    "id": "S404",
+    "name": "Shree Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.570402,
+    "longitude": 74.085012,
+    "rating": 4.5,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9789307632"
+  },
+  {
+    "id": "S405",
+    "name": "Mahalaxmi Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.694973,
+    "longitude": 74.113856,
+    "rating": 4.8,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9709388807"
+  },
+  {
+    "id": "S406",
+    "name": "Mahalaxmi Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.656206,
+    "longitude": 74.114277,
+    "rating": 4.3,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9920288742"
+  },
+  {
+    "id": "S407",
+    "name": "Jyoti Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.675156,
+    "longitude": 74.184254,
+    "rating": 4.8,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9343185021"
+  },
+  {
+    "id": "S408",
+    "name": "Balaji Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.572732,
+    "longitude": 74.199744,
+    "rating": 3.8,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9828661585"
+  },
+  {
+    "id": "S409",
+    "name": "Annapurna Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.630837,
+    "longitude": 74.205193,
+    "rating": 4.7,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9144231581"
+  },
+  {
+    "id": "S410",
+    "name": "Radhika Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.645464,
+    "longitude": 74.149899,
+    "rating": 3.9,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9836605011"
+  },
+  {
+    "id": "S411",
+    "name": "Shree Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.650665,
+    "longitude": 74.160226,
+    "rating": 4.0,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9350683937"
+  },
+  {
+    "id": "S412",
+    "name": "Shree Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.671925,
+    "longitude": 74.125052,
+    "rating": 4.3,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9891525740"
+  },
+  {
+    "id": "S413",
+    "name": "Sundaram Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.60963,
+    "longitude": 74.099958,
+    "rating": 4.6,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9528959483"
+  },
+  {
+    "id": "S414",
+    "name": "Sai Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.583512,
+    "longitude": 74.085174,
+    "rating": 4.1,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9745730495"
+  },
+  {
+    "id": "S415",
+    "name": "Annapurna Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.577743,
+    "longitude": 74.153886,
+    "rating": 4.8,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9858792593"
+  },
+  {
+    "id": "S416",
+    "name": "Raj Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.573109,
+    "longitude": 74.082126,
+    "rating": 4.2,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9691879364"
+  },
+  {
+    "id": "S417",
+    "name": "Kaveri Biryani Point",
+    "category": "🍕 Restaurant",
+    "latitude": 19.547062,
+    "longitude": 74.169564,
+    "rating": 4.4,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9924417548"
+  },
+  {
+    "id": "S418",
+    "name": "Om Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.560578,
+    "longitude": 74.156815,
+    "rating": 4.5,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9565511290"
+  },
+  {
+    "id": "S419",
+    "name": "Ashirwad Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.563786,
+    "longitude": 74.176947,
+    "rating": 3.5,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9569207354"
+  },
+  {
+    "id": "S420",
+    "name": "Ganga Veg House",
+    "category": "🍕 Restaurant",
+    "latitude": 19.603107,
+    "longitude": 74.049282,
+    "rating": 4.9,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9859720513"
+  },
+  {
+    "id": "S421",
+    "name": "Patel Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.624549,
+    "longitude": 74.112277,
+    "rating": 4.2,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9536980937"
+  },
+  {
+    "id": "S422",
+    "name": "Jyoti Supermarket",
+    "category": "🛒 Shopping",
+    "latitude": 19.577014,
+    "longitude": 74.037566,
+    "rating": 4.7,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9847709462"
+  },
+  {
+    "id": "S423",
+    "name": "Saraswati Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.624927,
+    "longitude": 74.027277,
+    "rating": 3.8,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9651269168"
+  },
+  {
+    "id": "S424",
+    "name": "Annapurna Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.691558,
+    "longitude": 74.0875,
+    "rating": 4.4,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9921711724"
+  },
+  {
+    "id": "S425",
+    "name": "Chirag Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.614919,
+    "longitude": 74.161303,
+    "rating": 4.4,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9193716038"
+  },
+  {
+    "id": "S426",
+    "name": "Ganesh Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.682072,
+    "longitude": 74.090854,
+    "rating": 4.5,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9843620952"
+  },
+  {
+    "id": "S427",
+    "name": "Manoj Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.627763,
+    "longitude": 74.172089,
+    "rating": 3.8,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9557784750"
+  },
+  {
+    "id": "S428",
+    "name": "Shree Hospital",
+    "category": "🏥 Medical",
+    "latitude": 19.619485,
+    "longitude": 74.125061,
+    "rating": 4.3,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9574218066"
+  },
+  {
+    "id": "S429",
+    "name": "Sai Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.540532,
+    "longitude": 74.117637,
+    "rating": 4.8,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9480068251"
+  },
+  {
+    "id": "S430",
+    "name": "Nandini Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.656514,
+    "longitude": 74.150669,
+    "rating": 4.1,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9345967605"
+  },
+  {
+    "id": "S431",
+    "name": "Saraswati Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.617122,
+    "longitude": 74.024167,
+    "rating": 4.8,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9512508757"
+  },
+  {
+    "id": "S432",
+    "name": "Patel Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.600774,
+    "longitude": 74.088616,
+    "rating": 4.8,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9963788339"
+  },
+  {
+    "id": "S433",
+    "name": "Raj Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.600453,
+    "longitude": 74.170821,
+    "rating": 4.9,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9135050129"
+  },
+  {
+    "id": "S434",
+    "name": "Kaveri Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.678276,
+    "longitude": 74.070781,
+    "rating": 3.7,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9724867877"
+  },
+  {
+    "id": "S435",
+    "name": "Laxmi Veg House",
+    "category": "🍕 Restaurant",
+    "latitude": 19.693195,
+    "longitude": 74.117014,
+    "rating": 4.3,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9834837133"
+  },
+  {
+    "id": "S436",
+    "name": "Ganga Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.680142,
+    "longitude": 74.180994,
+    "rating": 4.9,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9435992012"
+  },
+  {
+    "id": "S437",
+    "name": "Radhika Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.648999,
+    "longitude": 74.097693,
+    "rating": 4.1,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9461466191"
+  },
+  {
+    "id": "S438",
+    "name": "Sai Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.624761,
+    "longitude": 74.160916,
+    "rating": 3.7,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9172574821"
+  },
+  {
+    "id": "S439",
+    "name": "Mahalaxmi Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.609063,
+    "longitude": 74.143376,
+    "rating": 4.5,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9708411073"
+  },
+  {
+    "id": "S440",
+    "name": "Kaveri Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.60842,
+    "longitude": 74.147641,
+    "rating": 4.7,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9996745069"
+  },
+  {
+    "id": "S441",
+    "name": "Ganesh Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.559442,
+    "longitude": 74.157624,
+    "rating": 3.7,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9110664888"
+  },
+  {
+    "id": "S442",
+    "name": "Manoj Supermarket",
+    "category": "🛒 Shopping",
+    "latitude": 19.680181,
+    "longitude": 74.18014,
+    "rating": 4.3,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9234073521"
+  },
+  {
+    "id": "S443",
+    "name": "Ganesh Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.650875,
+    "longitude": 74.071991,
+    "rating": 4.0,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9766737383"
+  },
+  {
+    "id": "S444",
+    "name": "Balaji Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.675427,
+    "longitude": 74.0607,
+    "rating": 3.8,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9999863593"
+  },
+  {
+    "id": "S445",
+    "name": "Jyoti Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.538871,
+    "longitude": 74.108224,
+    "rating": 4.8,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9796204530"
+  },
+  {
+    "id": "S446",
+    "name": "Mahalaxmi Veg House",
+    "category": "🍕 Restaurant",
+    "latitude": 19.548723,
+    "longitude": 74.168051,
+    "rating": 4.2,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9546907652"
+  },
+  {
+    "id": "S447",
+    "name": "Balaji Hospital",
+    "category": "🏥 Medical",
+    "latitude": 19.542815,
+    "longitude": 74.086429,
+    "rating": 4.0,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9717835406"
+  },
+  {
+    "id": "S448",
+    "name": "Sundaram Hospital",
+    "category": "🏥 Medical",
+    "latitude": 19.674679,
+    "longitude": 74.076739,
+    "rating": 4.7,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9389972879"
+  },
+  {
+    "id": "S449",
+    "name": "Om Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.585202,
+    "longitude": 74.202936,
+    "rating": 4.3,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9244554566"
+  },
+  {
+    "id": "S450",
+    "name": "Manoj Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.62781,
+    "longitude": 74.159418,
+    "rating": 4.9,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9421648718"
+  },
+  {
+    "id": "S451",
+    "name": "Balaji Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.562714,
+    "longitude": 74.129619,
+    "rating": 4.0,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9316702026"
+  },
+  {
+    "id": "S452",
+    "name": "Jyoti Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.663238,
+    "longitude": 74.06392,
+    "rating": 4.6,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9297721175"
+  },
+  {
+    "id": "S453",
+    "name": "Patel Workshop",
+    "category": "🔧 Services",
+    "latitude": 19.600152,
+    "longitude": 74.18891,
+    "rating": 4.9,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9305784268"
+  },
+  {
+    "id": "S454",
+    "name": "Balaji Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.647348,
+    "longitude": 74.097242,
+    "rating": 4.8,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9409414246"
+  },
+  {
+    "id": "S455",
+    "name": "Shree Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.544018,
+    "longitude": 74.141835,
+    "rating": 5.0,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9479434044"
+  },
+  {
+    "id": "S456",
+    "name": "Chirag Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.644024,
+    "longitude": 74.09357,
+    "rating": 4.0,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9814296887"
+  },
+  {
+    "id": "S457",
+    "name": "Balaji Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.656873,
+    "longitude": 74.178988,
+    "rating": 4.0,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9370638478"
+  },
+  {
+    "id": "S458",
+    "name": "Sai Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.685352,
+    "longitude": 74.160109,
+    "rating": 4.0,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9774468702"
+  },
+  {
+    "id": "S459",
+    "name": "Shree General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.681705,
+    "longitude": 74.100063,
+    "rating": 4.8,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9169976171"
+  },
+  {
+    "id": "S460",
+    "name": "Vishal Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.532364,
+    "longitude": 74.10136,
+    "rating": 3.6,
+    "address": "Sitabuldi Market, Nagpur, Maharashtra",
+    "phone": "+91 9551173135"
+  },
+  {
+    "id": "S461",
+    "name": "Mahalaxmi Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.698691,
+    "longitude": 74.141693,
+    "rating": 4.4,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9658942688"
+  },
+  {
+    "id": "S462",
+    "name": "Kaveri Veg House",
+    "category": "🍕 Restaurant",
+    "latitude": 19.580194,
+    "longitude": 74.042288,
+    "rating": 4.5,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9729882057"
+  },
+  {
+    "id": "S463",
+    "name": "Nandini Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.661882,
+    "longitude": 74.138182,
+    "rating": 4.2,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9778436544"
+  },
+  {
+    "id": "S464",
+    "name": "Patel Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.645469,
+    "longitude": 74.035567,
+    "rating": 4.8,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9285764856"
+  },
+  {
+    "id": "S465",
+    "name": "Shree Gift House",
+    "category": "⚡ Other",
+    "latitude": 19.611143,
+    "longitude": 74.1143,
+    "rating": 5.0,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9913398167"
+  },
+  {
+    "id": "S466",
+    "name": "Ashirwad Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.683888,
+    "longitude": 74.072293,
+    "rating": 4.5,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9978070685"
+  },
+  {
+    "id": "S467",
+    "name": "Kaveri Book Depot",
+    "category": "⚡ Other",
+    "latitude": 19.596737,
+    "longitude": 74.077584,
+    "rating": 4.9,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9465446175"
+  },
+  {
+    "id": "S468",
+    "name": "Sai Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.577098,
+    "longitude": 74.166024,
+    "rating": 4.8,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9351103321"
+  },
+  {
+    "id": "S469",
+    "name": "Om Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.667618,
+    "longitude": 74.042161,
+    "rating": 4.8,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9835228696"
+  },
+  {
+    "id": "S470",
+    "name": "Raj General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.69051,
+    "longitude": 74.08726,
+    "rating": 4.8,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9657805911"
+  },
+  {
+    "id": "S471",
+    "name": "Sundaram Mart",
+    "category": "🛒 Shopping",
+    "latitude": 19.592536,
+    "longitude": 74.173855,
+    "rating": 4.2,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9266489069"
+  },
+  {
+    "id": "S472",
+    "name": "Mahalaxmi Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.596702,
+    "longitude": 74.167626,
+    "rating": 4.5,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9516867996"
+  },
+  {
+    "id": "S473",
+    "name": "Kaveri General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.641073,
+    "longitude": 74.089322,
+    "rating": 4.6,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9344297874"
+  },
+  {
+    "id": "S474",
+    "name": "Ashirwad Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.650265,
+    "longitude": 74.170881,
+    "rating": 4.3,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9212541213"
+  },
+  {
+    "id": "S475",
+    "name": "Ashirwad Supermarket",
+    "category": "🛒 Shopping",
+    "latitude": 19.62494,
+    "longitude": 74.19996,
+    "rating": 4.6,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9206679475"
+  },
+  {
+    "id": "S476",
+    "name": "Raj Plumbing",
+    "category": "🔧 Services",
+    "latitude": 19.598255,
+    "longitude": 74.034285,
+    "rating": 4.2,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9111644481"
+  },
+  {
+    "id": "S477",
+    "name": "Annapurna Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.621475,
+    "longitude": 74.151258,
+    "rating": 4.5,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9736389955"
+  },
+  {
+    "id": "S478",
+    "name": "Patel Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.637652,
+    "longitude": 74.157898,
+    "rating": 4.0,
+    "address": "Dashashwamedh Ghat, Varanasi, UP",
+    "phone": "+91 9222172066"
+  },
+  {
+    "id": "S479",
+    "name": "Ganga Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.647434,
+    "longitude": 74.057299,
+    "rating": 4.6,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9913558649"
+  },
+  {
+    "id": "S480",
+    "name": "Chirag Auto Garage",
+    "category": "🔧 Services",
+    "latitude": 19.601576,
+    "longitude": 74.12238,
+    "rating": 3.7,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9318265199"
+  },
+  {
+    "id": "S481",
+    "name": "Annapurna Veg House",
+    "category": "🍕 Restaurant",
+    "latitude": 19.59852,
+    "longitude": 74.168097,
+    "rating": 4.0,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9840816832"
+  },
+  {
+    "id": "S482",
+    "name": "Raj Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.566309,
+    "longitude": 74.06256,
+    "rating": 5.0,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9783628314"
+  },
+  {
+    "id": "S483",
+    "name": "Kaveri Bazaar",
+    "category": "🛒 Shopping",
+    "latitude": 19.643923,
+    "longitude": 74.174072,
+    "rating": 3.7,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9906828565"
+  },
+  {
+    "id": "S484",
+    "name": "Raj Clinic",
+    "category": "🏥 Medical",
+    "latitude": 19.707422,
+    "longitude": 74.127442,
+    "rating": 3.9,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9412037625"
+  },
+  {
+    "id": "S485",
+    "name": "Sundaram Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.552346,
+    "longitude": 74.169568,
+    "rating": 3.6,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9268056123"
+  },
+  {
+    "id": "S486",
+    "name": "Radhika Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.684265,
+    "longitude": 74.101669,
+    "rating": 4.2,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9414085968"
+  },
+  {
+    "id": "S487",
+    "name": "Nandini Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.585339,
+    "longitude": 74.167146,
+    "rating": 4.4,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9649268230"
+  },
+  {
+    "id": "S488",
+    "name": "Ganga Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.641843,
+    "longitude": 74.11416,
+    "rating": 3.6,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9128559322"
+  },
+  {
+    "id": "S489",
+    "name": "Nandini Cyber Cafe",
+    "category": "⚡ Other",
+    "latitude": 19.639068,
+    "longitude": 74.111825,
+    "rating": 4.8,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9371610362"
+  },
+  {
+    "id": "S490",
+    "name": "Om Mega Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.533814,
+    "longitude": 74.136587,
+    "rating": 4.1,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9275330961"
+  },
+  {
+    "id": "S491",
+    "name": "Balaji Medical",
+    "category": "🏥 Medical",
+    "latitude": 19.647908,
+    "longitude": 74.096785,
+    "rating": 4.1,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9505827015"
+  },
+  {
+    "id": "S492",
+    "name": "Raj General Store",
+    "category": "🛒 Shopping",
+    "latitude": 19.627875,
+    "longitude": 74.027178,
+    "rating": 3.8,
+    "address": "Karol Bagh, New Delhi",
+    "phone": "+91 9434025751"
+  },
+  {
+    "id": "S493",
+    "name": "Annapurna Tandoor",
+    "category": "🍕 Restaurant",
+    "latitude": 19.617293,
+    "longitude": 74.049024,
+    "rating": 3.8,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9639701652"
+  },
+  {
+    "id": "S494",
+    "name": "Ashirwad Mobile World",
+    "category": "⚡ Other",
+    "latitude": 19.648427,
+    "longitude": 74.114359,
+    "rating": 4.7,
+    "address": "FC Road, Pune, Maharashtra",
+    "phone": "+91 9850780073"
+  },
+  {
+    "id": "S495",
+    "name": "Radhika Pharmacy",
+    "category": "🏥 Medical",
+    "latitude": 19.658241,
+    "longitude": 74.190413,
+    "rating": 4.8,
+    "address": "MI Road, Jaipur, Rajasthan",
+    "phone": "+91 9572456268"
+  },
+  {
+    "id": "S496",
+    "name": "Chirag Dhaba",
+    "category": "🍕 Restaurant",
+    "latitude": 19.708276,
+    "longitude": 74.133507,
+    "rating": 3.5,
+    "address": "Park Street, Kolkata, West Bengal",
+    "phone": "+91 9505792720"
+  },
+  {
+    "id": "S497",
+    "name": "Mahalaxmi Care Center",
+    "category": "🏥 Medical",
+    "latitude": 19.698083,
+    "longitude": 74.127958,
+    "rating": 4.1,
+    "address": "MG Road, Bengaluru, Karnataka",
+    "phone": "+91 9264352517"
+  },
+  {
+    "id": "S498",
+    "name": "Ganga Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.56327,
+    "longitude": 74.128221,
+    "rating": 3.6,
+    "address": "Shivaji Nagar, Pune, Maharashtra",
+    "phone": "+91 9648707665"
+  },
+  {
+    "id": "S499",
+    "name": "Mahalaxmi Electricals",
+    "category": "🔧 Services",
+    "latitude": 19.555855,
+    "longitude": 74.129271,
+    "rating": 3.9,
+    "address": "T Nagar, Chennai, Tamil Nadu",
+    "phone": "+91 9968117186"
+  },
+  {
+    "id": "S500",
+    "name": "Shree Family Restaurant",
+    "category": "🍕 Restaurant",
+    "latitude": 19.597775,
+    "longitude": 74.207259,
+    "rating": 4.4,
+    "address": "CG Road, Ahmedabad, Gujarat",
+    "phone": "+91 9932104124"
+  }
+]

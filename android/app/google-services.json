@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1096078522666",
+    "project_id": "shops-client-enquiry-system",
+    "storage_bucket": "shops-client-enquiry-system.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1096078522666:android:15338bd285f506cb4a0653",
+        "android_client_info": {
+          "package_name": "com.example.filter_nearby_shops_client_enquiry_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBc1XuTEVJ8E2CmBOhsHhSFWo_rpK8cOKk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
